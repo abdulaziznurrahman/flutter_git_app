@@ -29,7 +29,7 @@ class FirstScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.grey.shade100,
       appBar: AppBar(
-        title: const Text("First Screen"),
+        title: const Text("My First Screen"),
         centerTitle: true,
       ),
       body: Center(
@@ -50,7 +50,7 @@ class FirstScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 15),
                 const Text(
-                  "Welcome",
+                  "Welcome to Flutter",
                   style: TextStyle(
                     fontSize: 24,
                     fontWeight: FontWeight.bold,
